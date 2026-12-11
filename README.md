@@ -1,5 +1,8 @@
 # SiliconEye
 
+> **This project is now maintained at Chipforge:** <https://github.com/chip-forge/silicon-eye>.
+> This personal repository is no longer updated; please open issues and pull requests there.
+
 **A multi-modal understanding benchmark for hardware design**, plus the
 figure–paper–RTL corpus it was curated from.
 
